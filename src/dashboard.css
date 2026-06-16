@@ -1,0 +1,232 @@
+/* ── Dashboard layout ── */
+.db-main {
+    align-items: stretch;
+    justify-content: flex-start;
+}
+
+.db-layout {
+    display: flex;
+    flex: 1;
+}
+
+.db-content {
+    flex: 1;
+}
+
+/* ── Sidebar ── */
+.db-sidebar {
+    width: 220px;
+    min-width: 220px;
+    background: #1a2f4a;
+    padding: 32px 0;
+}
+
+.db-sidenav {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.db-sidenav-btn {
+    background: none;
+    border: none;
+    color: rgba(255, 255, 255, 0.65);
+    text-align: left;
+    padding: 12px 24px;
+    font-size: 0.875rem;
+    font-family: inherit;
+    cursor: pointer;
+    border-left: 3px solid transparent;
+    transition: color 0.15s, border-color 0.15s, background 0.15s;
+    letter-spacing: 0.02em;
+}
+
+.db-sidenav-btn:hover {
+    color: #fff;
+    background: rgba(255, 255, 255, 0.06);
+}
+
+.db-sidenav-btn.active {
+    color: #fff;
+    border-left-color: #fff;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* ── Content area ── */
+.db-content {
+    flex: 1;
+    background: #f0f2f5;
+    padding: 40px 48px;
+    overflow-y: auto;
+}
+
+/* ── Card (matches login-box style) ── */
+.db-card {
+    background: #fff;
+    border-radius: 4px;
+    box-shadow: 0 2px 12px rgba(26, 47, 74, 0.1);
+    padding: 36px 40px;
+    max-width: 900px;
+}
+
+.db-card-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #1a2f4a;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin: 0 0 28px 0;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #e2e6ea;
+}
+
+/* ── Search row ── */
+.db-search-row {
+    display: flex;
+    align-items: flex-end;
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+.db-inline-field {
+    margin: 0;
+    flex: 0 0 200px;
+}
+
+/* Reuse bb-field styles from login */
+.db-inline-field label {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #1a2f4a;
+    margin-bottom: 6px;
+}
+
+.db-inline-field input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #cdd3da;
+    border-radius: 3px;
+    font-size: 0.9rem;
+    color: #1a2f4a;
+    outline: none;
+    transition: border-color 0.15s;
+    box-sizing: border-box;
+}
+
+.db-inline-field input:focus {
+    border-color: #1a2f4a;
+}
+
+.db-search-btn {
+    padding: 10px 24px;
+    background: #1a2f4a;
+    color: #fff;
+    border: none;
+    border-radius: 3px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background 0.15s;
+    height: 40px;
+}
+
+.db-search-btn:hover {
+    background: #24406a;
+}
+
+/* ── Table ── */
+.db-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.875rem;
+    color: #1a2f4a;
+}
+
+.db-table thead tr {
+    border-bottom: 2px solid #1a2f4a;
+}
+
+.db-table th {
+    text-align: left;
+    padding: 10px 14px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #1a2f4a;
+}
+
+.db-table td {
+    padding: 12px 14px;
+    border-bottom: 1px solid #e2e6ea;
+    color: #2c3e50;
+}
+
+.db-table tbody tr:hover {
+    background: #f7f9fb;
+}
+
+.db-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* ── Detail card ── */
+.db-detail-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.db-detail-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 0;
+    border-bottom: 1px solid #e2e6ea;
+    font-size: 0.9rem;
+    color: #2c3e50;
+}
+
+.db-detail-row:last-child {
+    border-bottom: none;
+}
+
+.db-detail-label {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #1a2f4a;
+}
+
+/* ── States ── */
+.db-loading {
+    color: #8a9bb0;
+    font-size: 0.875rem;
+}
+
+.db-empty {
+    color: #8a9bb0;
+    font-size: 0.875rem;
+    margin: 0;
+}
+
+.db-error {
+    color: #c0392b;
+    font-size: 0.875rem;
+    margin: 0;
+}
+
+.db-welcome {
+    color: #8a9bb0;
+    font-size: 0.875rem;
+}
+
+.db-result {
+    min-height: 40px;
+}
